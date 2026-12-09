@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="186" viewBox="0 0 860 186" role="img" aria-label="Nuh Priyonggo, Data Scientist">
+  <defs>
+    <pattern id="dotgrid-dark" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#2A3342" />
+    </pattern>
+  </defs>
+
+  <rect width="860" height="186" fill="#0F141C" />
+  <rect width="860" height="186" fill="url(#dotgrid-dark)" opacity="0.8" />
+  <rect x="0.5" y="0.5" width="859" height="185" fill="none" stroke="#263040" stroke-width="1" />
+
+  <!-- Top accent hairline -->
+  <rect x="0" y="0" width="860" height="3" fill="#DE4C7C" />
+
+  <!-- Left editorial copy -->
+  <text x="36" y="42" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="500" letter-spacing="1.4" fill="#F0739C">DATA SCIENTIST  ·  SEMARANG, INDONESIA</text>
+  <text x="36" y="90" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="-0.8" fill="#F1F4F8">Nuh Priyonggo</text>
+  <text x="36" y="122" font-family="Georgia, 'Times New Roman', serif" font-size="15.5" fill="#B5C0D0">Python, SQL, machine learning, and LLM evaluation.</text>
+  <text x="36" y="148" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#8492A6">B.CS Informatics, Telkom University (GPA 3.85)  ·  portfolio-nuhp.vercel.app</text>
+
+  <!-- Vertical separator -->
+  <line x1="590" y1="24" x2="590" y2="164" stroke="#263040" stroke-width="1" />
+
+  <!-- Right mini Almanac baseline-vs-final chart motif -->
+  <text x="614" y="40" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="500" letter-spacing="1.1" fill="#8492A6">MEASURED BENCHMARKS</text>
+
+  <!-- Row 1: Churn Recall -->
+  <text x="614" y="64" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#C5D0DF">Churn Recall</text>
+  <rect x="614" y="70" width="100" height="5" fill="#354154" />
+  <rect x="614" y="77" width="129" height="6" fill="#DE4C7C" />
+  <text x="752" y="83" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" fill="#F1F4F8">71.4%</text>
+
+  <!-- Row 2: RAG Faithfulness -->
+  <text x="614" y="106" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#C5D0DF">RAG Faithfulness</text>
+  <rect x="614" y="112" width="124" height="5" fill="#354154" />
+  <rect x="614" y="119" width="176" height="6" fill="#DE4C7C" />
+  <text x="798" y="125" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" fill="#F1F4F8">0.975</text>
+
+  <!-- Row 3: CNN Val Acc -->
+  <text x="614" y="148" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#C5D0DF">75-Class CNN Acc</text>
+  <rect x="614" y="154" width="97" height="5" fill="#354154" />
+  <rect x="614" y="161" width="135" height="6" fill="#DE4C7C" />
+  <text x="758" y="167" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" fill="#F1F4F8">74.9%</text>
+</svg>
